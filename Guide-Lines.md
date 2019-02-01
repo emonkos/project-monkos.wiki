@@ -1,0 +1,13 @@
+For proper execution of a project there should be some kind of defined set of guideline. These could be viewed as a set of open guidelines that could change as development progress, reviews received and feedbacks received over time. This needs to be viewed as a ray of light when there is no light. These are to be view as a good to follow guide
+
+Table of Content:
+* [Introduction](https://github.com/emonkos/project-monkos/wiki/_new#introduction)
+
+## Introduction
+As you might have known, this is not like a typical project where you work only in one component, rather this is a project which involves may components that could be Open Source (OSS) of propitiatory. Each component might have its own standards and guide lines. So the idea is not to follow this guide line blindly (like a Monkey :)) rather apply your logic before adhering to a guide line.
+The idea is to follow what is good for the component and the already existing guidelines and standard. If there is none or if you are working on completely new,  follow this guidelines
+Please see below for some well-known style
+
+Linux Kernel (good for C programs): https://www.kernel.org/doc/html/v4.10/process/coding-style.html
+
+CPP: https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
