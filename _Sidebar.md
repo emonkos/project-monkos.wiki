@@ -2,4 +2,5 @@
 
 ***
 1. [Monk OS](https://github.com/emonkos/project-monkos/wiki)
-2. [Getting Started](https://github.com/emonkos/project-monkos/wiki/How-to-build-Monk-OS)
+2. [Guide Lines for Development](https://github.com/emonkos/project-monkos/wiki/Guide-Lines)
+3. [Getting Started](https://github.com/emonkos/project-monkos/wiki/How-to-build-Monk-OS)
