@@ -21,7 +21,7 @@ Add depot_tools to the end of your PATH (you will probably want to put this in y
 
 `repo sync`
 
-### Sourcing the Distro
+# Sourcing the Distro
 The Distro is sourced using the script `setup-monk`:
 
 `source setup-monk`
@@ -40,11 +40,11 @@ For more help on sourcing the Distro:
 
 `source setup-monk -help`
 
-### Building the project
+# Building the project
 
 `bitbake monkos-minimal-boot`
 
 
-### Note:
+# Note:
 
 * Currently the development is done in `sumo` branch, So source the Distro for `sumo` branch.
