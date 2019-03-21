@@ -11,3 +11,10 @@ Please see below for some well-known style
 Linux Kernel (good for C programs): https://www.kernel.org/doc/html/v4.10/process/coding-style.html
 
 CPP: https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
+
+## How to contribute
+We are just starting off....We could use all the help we could use. You could contribute to [Monk OS](https://emonkos.github.io) by new code development, testing, bug fixes, cool ideas or even by bringing this project to the masses :wink:. Please read forward on how to contribute.
+
+### Code Contribution
+### Issue Reporting
+### Idea Contribution
