@@ -7,3 +7,4 @@ If you have any queries or are seeing any problem don't hesitate to reach us. We
 * [Mail](mailto:info.monkos@gmail.com)
 * [Mail List](https://groups.google.com/d/forum/monk-os-dev)
 * [Slack](https://join.slack.com/t/monkos/shared_invite/enQtMzk5MTQ5MjI5NDQ0LWNkNzk2NmU3ZWZmZjEyYjQ5ZTAyZjY4ODVlYTg4Nzk5YzZiYTI1MDg2NjExODUzOTllNjZhMTdmNWVjOTYzMzI)
+* [Issue](https://github.com/emonkos/project-monkos/issues)
