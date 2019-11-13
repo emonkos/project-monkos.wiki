@@ -42,7 +42,7 @@ For more help on sourcing the Distro:
 
 # Building the project
 
-`bitbake monkos-minimal-boot`
+`bitbake monkos-generic-image`
 
 
 # Note:
